@@ -102,6 +102,7 @@ plt.imshow(cv2.cvtColor(closed_image, cv2.COLOR_BGR2RGB)) # Convert BGR to RGB
 plt.title("Closing Operation")
 plt.axis('off')
 plt.show()
+```
 
 <img width="401" height="423" alt="image" src="https://github.com/user-attachments/assets/e95544b6-1313-4931-a0c6-740dd1e61ccb" />
 
